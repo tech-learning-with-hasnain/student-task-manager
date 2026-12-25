@@ -1,0 +1,8 @@
+# Local environment and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep the starter data file, but ignore local backups
+data/*.bak
